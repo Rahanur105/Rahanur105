@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,55:172554,100:312e81&height=170&section=header&text=Rahanur%20Rahman&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Computer%20Science%20%7C%20Web%20Development%20%7C%20AI%20%26%20ML&descAlignY=58&descSize=14" alt="Rahanur Rahman profile banner" width="100%" />
 </div>
 
 <table>
